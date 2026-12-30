@@ -408,3 +408,30 @@ INSERT INTO users (name, email, password, role) VALUES
 (7, 3, 90),  (7, 5, 50),
 (8, 2, 100), (8, 4, 15),
 (9, 1, 10),  (9, 2, 0),  (9, 5, 65);
+
+
+
+
+
+
+
+
+
+CREATE TABLE certi (
+    id int AUTO_INCREMENT PRIMARY KEY,
+    forgieng key reff(cour.id)
+    code varchar(40) not null uniqe
+    score decimal(4.2) between 0 and 100,
+)
+
+
+
+
+
+ update courses set for
+
+
+ select * from courses where prix between 100 and 300 and lang= "fr" or lang = "ar"
+
+
+select id from courses group by categories or

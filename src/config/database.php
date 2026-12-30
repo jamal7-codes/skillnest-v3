@@ -1,7 +1,7 @@
 <?php
 try {
     $pdo = new PDO(
-        'mysql:host=db;dbname=skillnest;charset=utf8mb4',
+        'mysql:host=db;dbname=skillnest_v3;charset=utf8mb4',
         'root',
         'root',
         [
@@ -10,5 +10,5 @@ try {
         ]
     );
 } catch (PDOException $e) {
-    exit('Service indisponible, réessayez plus tard.');
+    exit('database error: ' . $e->getMessage());
 }
